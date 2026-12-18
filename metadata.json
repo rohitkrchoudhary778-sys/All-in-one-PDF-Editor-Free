@@ -1,0 +1,6 @@
+{
+  "name": "FolioForge Studio",
+  "description": "Browser-based PDF and image studio for editing scanned or native text documents, raster layers, and 3D page compositions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
